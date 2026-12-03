@@ -6,7 +6,7 @@ const PORT = process.env.PORT || 8080;
 app.use(express.json());
 
 app.get("/", (req , res) => {
-    res.send("Success")
+    res.send("Success to the Deploy")
 })
 
 app.listen(PORT, () => {
